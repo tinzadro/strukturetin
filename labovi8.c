@@ -54,7 +54,7 @@ Cvor* skiniIzReda(Red* r) { //skida i vraca prvi element s pocetka reda te oslob
 	r->pocetak = r->pocetak->next;
 
 	if (r->pocetak == NULL) {
-		r->kraj == NULL;
+		r->kraj = NULL;
 	}
 	free(temp);
 	return stabloCvor;
@@ -230,10 +230,10 @@ int main() {
 			printf("Unesite vrijednost za brisanje: ");
 			scanf("%d", &x);
 			if (!pronadji(korijen, x)) {
-				printf("Element nije pronadjen u stablu\n");
+				printf("Element nije pronadjen u stablu\n", x);
 			} else {
 				korijen = obrisi(korijen, x);
-				printf("Element %d je obrisan\n");
+				printf("Element %d je obrisan\n", x);
 			}
 			break;
 		case 4:
